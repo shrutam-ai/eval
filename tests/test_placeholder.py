@@ -2,13 +2,13 @@ import pytest
 
 from shrutam_eval.cli import main
 from shrutam_eval.providers.base import SpeechToText
-from shrutam_eval.providers.sarvam import Sarvam
+from shrutam_eval.providers.gnani import Gnani
 
 
 def test_provider_placeholder():
-    assert issubclass(Sarvam, SpeechToText)
+    assert issubclass(Gnani, SpeechToText)
     with pytest.raises(NotImplementedError):
-        Sarvam().transcribe("unused.wav", "kn")
+        Gnani().transcribe("unused.wav", "kn")
 
 
 def test_run(monkeypatch, capsys):

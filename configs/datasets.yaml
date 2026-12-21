@@ -1,0 +1,4 @@
+datasets:
+  calls-v0:
+    audio_glob: "data/calls-v0/audio/*.wav"
+    answer_key: data/calls-v0/answer_key.csv

@@ -1,0 +1,13 @@
+providers:
+  sarvam:
+    api_key_env: SARVAM_API_KEY
+  deepgram:
+    api_key_env: DEEPGRAM_API_KEY
+  gnani:
+    api_key_env: GNANI_API_KEY
+  faster_whisper_local:
+    model: large-v3
+    device: cuda
+    compute_type: int8_float16
+  indicconformer_local:
+    token_env: HF_TOKEN

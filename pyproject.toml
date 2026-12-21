@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shrutam-eval"
+version = "0.1.0"
+requires-python = ">=3.11,<3.12"
+dependencies = ["python-dotenv", "pyyaml", "jiwer", "pandas", "rich", "pytest"]
+
+[project.optional-dependencies]
+local = []
+
+[project.scripts]
+shrutam-eval = "shrutam_eval.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

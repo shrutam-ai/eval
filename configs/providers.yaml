@@ -1,7 +1,10 @@
 providers:
   sarvam:
+    model: saaras:v4
+    mode: codemix
     api_key_env: SARVAM_API_KEY
   deepgram:
+    model: nova-3
     api_key_env: DEEPGRAM_API_KEY
   gnani:
     api_key_env: GNANI_API_KEY
